@@ -8,7 +8,12 @@
     "config.json"
   ],
   "attributes": {
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-07-15T11:58:56Z"
+    },
     "uuid": "13e0ab48-1a42-4f7e-b679-318df38c1587",
+    "lastModificationSignature": "c61256c9d4ab4843aa0d5d4679f74e71f07643092a825d88f21f7f211738312a",
     "enabled": true
   }
 }

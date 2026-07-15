@@ -1,0 +1,19 @@
+{
+  "scope": "A",
+  "description": "Read-only reporting connection (reporting user)",
+  "version": 1,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "config.json"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "admin",
+      "timestamp": "2026-07-15T12:04:31Z"
+    },
+    "uuid": "65f5d89e-7e01-4584-b014-030761c21caf",
+    "lastModificationSignature": "85f7d748a0f320521c33814883da2b04103449ceea7e2b55efadbfb1903af6ee",
+    "enabled": true
+  }
+}
